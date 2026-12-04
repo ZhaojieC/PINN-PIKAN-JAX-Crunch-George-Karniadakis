@@ -1,10 +1,12 @@
-# Signaling–Biophysical Framework
+# PINN-PIKAN-JAX: Signaling–Biophysical Framework
 
 Code for
 
 > Zhaojie Chai, Nazanin Ahmadi Daryakenari, and George E. Karniadakis.
 > A Multiscale Signaling–Biophysical Framework Reveals Mechanisms of Macrophage-Mediated RBC Clearance in Sickle Cell and Gaucher Disease.
 > *PNAS Nexus* 5(10): pgag348 (2026). https://doi.org/10.1093/pnasnexus/pgag348
+
+Until December 2026 this repository was called `Signaling-Biophysical-Framework`; links to the old name lead here.
 
 ## `pinn_jax/`: PINN parameter inference (JAX)
 
@@ -52,3 +54,7 @@ If you use this code, please cite:
 
 - Zhaojie Chai, Marine de Person, Pierre A. Buffet, Melanie Franco, and George Em Karniadakis. Quantifying the Biophysical Properties of Red Blood Cells in Gaucher Disease. *Biophysical Journal* 125(23): 6766–6785 (2026). https://doi.org/10.1016/j.bpj.2026.10.021
 - Juan Diego Toscano, Zhaojie Chai, and George Em Karniadakis. GRAFT-ATHENA: Self-Improving Agentic Teams for Autonomous Discovery and Evolutionary Numerical Algorithms. arXiv:2605.11117 (2026). https://arxiv.org/abs/2605.11117
+
+## License
+
+MIT, see [LICENSE](LICENSE).

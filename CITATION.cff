@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
-title: "Signaling–Biophysical Framework"
+title: "PINN-PIKAN-JAX: parameter inference for a macrophage signaling model (Signaling–Biophysical Framework)"
 type: software
 authors:
   - family-names: Chai
@@ -12,7 +12,8 @@ authors:
   - family-names: Karniadakis
     given-names: George Em
     affiliation: Brown University
-repository-code: "https://github.com/ZhaojieC/Signaling-Biophysical-Framework"
+repository-code: "https://github.com/ZhaojieC/PINN-PIKAN-JAX-Crunch-George-Karniadakis"
+license: MIT
 preferred-citation:
   type: article
   title: "A multiscale signaling–biophysical framework reveals mechanisms of macrophage-mediated RBC clearance in sickle cell and Gaucher disease"

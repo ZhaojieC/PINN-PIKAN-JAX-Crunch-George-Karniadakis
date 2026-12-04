@@ -2,7 +2,7 @@
 # signaling-biophysical framework reveals mechanisms of macrophage-mediated RBC
 # clearance in sickle cell and Gaucher disease, PNAS Nexus 5(10), pgag348 (2026),
 # https://doi.org/10.1093/pnasnexus/pgag348
-# https://github.com/ZhaojieC/Signaling-Biophysical-Framework
+# https://github.com/ZhaojieC/PINN-PIKAN-JAX-Crunch-George-Karniadakis
 # If you use this code, please cite the article above (see CITATION.cff).
 
 # Physics-Informed Neural Network with Uncertainty Quantification and Parameter Statistics
