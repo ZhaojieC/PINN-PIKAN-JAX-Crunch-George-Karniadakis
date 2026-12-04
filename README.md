@@ -50,5 +50,5 @@ If you use this code, please cite:
 
 ## Related publications
 
-- Zhaojie Chai, Marine de Person, Pierre A. Buffet, Melanie Franco, and George Em Karniadakis. Quantifying the Biophysical Properties of Red Blood Cells in Gaucher Disease. *Biophysical Journal* (2026). https://doi.org/10.1016/j.bpj.2026.10.021
+- Zhaojie Chai, Marine de Person, Pierre A. Buffet, Melanie Franco, and George Em Karniadakis. Quantifying the Biophysical Properties of Red Blood Cells in Gaucher Disease. *Biophysical Journal* 125(23): 6766–6785 (2026). https://doi.org/10.1016/j.bpj.2026.10.021
 - Juan Diego Toscano, Zhaojie Chai, and George Em Karniadakis. GRAFT-ATHENA: Self-Improving Agentic Teams for Autonomous Discovery and Evolutionary Numerical Algorithms. arXiv:2605.11117 (2026). https://arxiv.org/abs/2605.11117
