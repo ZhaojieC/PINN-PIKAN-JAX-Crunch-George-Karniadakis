@@ -1,5 +1,7 @@
 # PINN-PIKAN-JAX: Signaling–Biophysical Framework
 
+*[CRUNCH Group](https://www.brown.edu/research/projects/crunch/) of Prof. [George Em Karniadakis](https://www.brown.edu/research/projects/crunch/george-karniadakis), Brown University.*
+
 Code for
 
 > Zhaojie Chai, Nazanin Ahmadi Daryakenari, and George E. Karniadakis.
